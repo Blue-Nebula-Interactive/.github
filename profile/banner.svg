@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" role="img" aria-label="Blue Nebula. Web and software consultancy, established 2017.">
+  <rect width="1280" height="420" rx="6" fill="#141112"/>
+  <g fill="#f4f2e5" transform="translate(64 78) scale(0.72)">
+    <polygon points="164.315 363.632 228.52 363.632 228.52 0 164.315 0"/>
+    <polygon points="107.306 363.632 149.725 363.632 149.725 0 107.306 0"/>
+    <polygon points="66.803 363.632 92.717 363.632 92.717 0 66.803 0"/>
+    <polygon points="39.256 363.632 52.213 363.632 52.213 0 39.256 0"/>
+    <polygon points="18.189 363.632 24.668 363.632 24.668 0 18.189 0"/>
+    <polygon points="0 363.632 3.6 363.632 3.6 0 0 0"/>
+    <path d="M258.072,363.632 L243.108,363.632 L243.108,0 L251.32,0 C315.215,0 359.371,42.596 359.371,96.104 C359.371,131.427 343.267,158.439 315.734,171.427 C351.578,186.493 372.877,216.101 372.877,257.14 C372.877,316.36 327.683,363.632 258.072,363.632"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="500" letter-spacing="1.8">
+    <text x="420" y="112" fill="#f4f2e5">WEB &amp; SOFTWARE CONSULTANCY · EST. 2017</text>
+    <g fill="#f4f2e5" fill-opacity="0.62">
+      <text x="420" y="292">PRACTICE</text>
+      <text x="700" y="292">OFFERING</text>
+      <text x="980" y="292">CLIENTS</text>
+    </g>
+  </g>
+  <text x="416" y="212" fill="#f4f2e5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="96" font-weight="800" letter-spacing="2">BLUE NEBULA</text>
+  <rect x="420" y="258" width="796" height="1" fill="#f4f2e5" fill-opacity="0.18"/>
+  <g fill="#f4f2e5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17">
+    <text x="420" y="322">Design and development</text>
+    <text x="700" y="322">High-fidelity web applications</text>
+    <text x="980" y="322">Enterprises worldwide</text>
+  </g>
+  <rect x="420" y="340" width="56" height="3" fill="rgb(0,142,174)"/>
+</svg>
