@@ -101,7 +101,7 @@ def hairline(x, y, w, h=1):
     return rect(x, y, w, h, BONE, HAIR)
 
 
-def cells(on, cols, rows, x, y, cell, fill):
+def cells(on, cols, rows, x, y, cell, fill, bleed=0.0):
     """A pixel grid as one path, with each row's runs merged."""
     d = []
     for r in range(rows):
@@ -111,7 +111,7 @@ def cells(on, cols, rows, x, y, cell, fill):
                 start = c
                 while c < cols and on(c, r):
                     c += 1
-                d.append(f"M{num(x + start * cell)} {num(y + r * cell)}h{num((c - start) * cell)}v{num(cell)}h{num(-(c - start) * cell)}z")
+                d.append(f"M{num(x + start * cell)} {num(y + r * cell)}h{num((c - start) * cell)}v{num(cell + bleed)}h{num(-(c - start) * cell)}z")
             else:
                 c += 1
     return f'<path fill="{fill}" shape-rendering="crispEdges" d="{"".join(d)}"/>'
@@ -180,7 +180,7 @@ def hero():
     gx, gy = x0 + bx0, base + by0
     body.append(f'<clipPath id="w"><path d="{WORDMARK.d("BLUE NEBULA", size, x0, base)}"/></clipPath>')
     body.append(f'<g clip-path="url(#w)">{rect(gx - 2, gy - 2, bx1 - bx0 + 4, by1 - by0 + 4, BONE)}'
-                f'{cells(lambda c, r: not bone(c, r), cols, rows, gx, gy, cell, ACC)}</g>')
+                f'{cells(lambda c, r: not bone(c, r), cols, rows, gx, gy, cell, ACC, bleed=0.5)}</g>')
     bottom = base + by1
 
     # Spec row.
